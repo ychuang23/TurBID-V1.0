@@ -1,0 +1,22 @@
+# Simulation output and the local, pre-release implementation
+/result/
+/archive/
+
+# MATLAB editor backups, crash reports and generated files
+*.asv
+*.m~
+*.autosave
+*.mex*
+matlab_crash_dump.*
+java.log.*
+hs_err_pid*.log
+slprj/
+codegen/
+*.mltbx
+
+# Local system and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
